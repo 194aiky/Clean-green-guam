@@ -1,0 +1,30 @@
+{
+  "name": "Clean Green Sustainable Solutions",
+  "shortName": "Clean Green Guam",
+  "abbr": "CGSS",
+  "tagline": "Be a responsible caretaker",
+  "domain": "https://www.cleangreenguam.com",
+  "indexable": true,
+  "language": "en",
+
+  "officePhone": "(671) 649-3463",
+  "officeTel": "+16716493463",
+  "phone": "(671) 488-0112",
+  "phoneTel": "+16714880112",
+  "email": "cleangreenguam@gmail.com",
+
+  "street": "340 San Vitores Road",
+  "unit": "Ypao Plaza Unit 302",
+  "city": "Tamuning",
+  "region": "GU",
+  "postal": "96913",
+  "country": "US",
+
+  "videoUrl": "https://www.youtube.com/watch?v=EAnrPac2zqI",
+
+  "formEndpoint": "",
+  "formTimeoutMs": 15000,
+
+  "credit": { "name": "Scalority", "url": "https://scalority.com" },
+  "themeColor": "#0A3552"
+}

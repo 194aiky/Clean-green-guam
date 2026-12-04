@@ -1,0 +1,201 @@
+{
+  "guam-lids-house": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 450
+  },
+  "guam-inspection": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 451
+  },
+  "guam-site-visit": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 451
+  },
+  "guam-backfill-ce7": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 450
+  },
+  "guam-tank-in-trench": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 450
+  },
+  "guam-tank-and-box": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 450
+  },
+  "guam-box-and-lids": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 450
+  },
+  "guam-cen5-site": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 609
+  },
+  "guam-lids-sand": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 451
+  },
+  "guam-house-excavation": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 451
+  },
+  "guam-open-pit": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 451
+  },
+  "vietnam-leveling": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 600
+  },
+  "vietnam-forklift": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 600
+  },
+  "japan-site": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 800
+  },
+  "usa-tanks": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 600
+  },
+  "usa-residential": {
+    "widths": [
+      453
+    ],
+    "w": 453,
+    "h": 453
+  },
+  "about-rouse": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 791
+  },
+  "japan-crane": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 600
+  },
+  "japan-site-visit": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 600
+  },
+  "guam-excavator": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 800
+  },
+  "guam-backhoe-lift": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 600
+  },
+  "tank-level": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 600
+  },
+  "guam-lids-coral": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 800
+  },
+  "guam-sampling": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 1067
+  },
+  "guam-coast": {
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 451
+  }
+}

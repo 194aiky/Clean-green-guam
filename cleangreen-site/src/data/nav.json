@@ -1,0 +1,23 @@
+{
+  "primary": [
+    { "label": "Systems", "path": "/fujiclean-systems/" },
+    { "label": "Specifications", "path": "/specifications/" },
+    { "label": "Services", "path": "/services/" },
+    { "label": "Guam law", "path": "/guam-pl-37-105/" },
+    { "label": "Resources", "path": "/resources/" },
+    { "label": "About", "path": "/about/" }
+  ],
+  "footerExplore": [
+    { "label": "FujiClean systems", "path": "/fujiclean-systems/" },
+    { "label": "Specifications", "path": "/specifications/" },
+    { "label": "Services", "path": "/services/" },
+    { "label": "Guam Public Law 37-105", "path": "/guam-pl-37-105/" }
+  ],
+  "footerCompany": [
+    { "label": "About", "path": "/about/" },
+    { "label": "Resources", "path": "/resources/" },
+    { "label": "Events", "path": "/events/" },
+    { "label": "Water-saving tips", "path": "/water-saving-tips/" },
+    { "label": "Contact", "path": "/contact/" }
+  ]
+}

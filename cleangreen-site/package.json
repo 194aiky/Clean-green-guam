@@ -1,0 +1,22 @@
+{
+  "name": "clean-green-guam-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clean Green Guam marketing site, built by Scalority. Static HTML/CSS/JS, zero runtime dependencies.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs",
+    "images": "node scripts/images.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "latest",
+    "sharp": "latest",
+    "@fontsource-variable/bricolage-grotesque": "latest",
+    "@fontsource-variable/source-sans-3": "latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

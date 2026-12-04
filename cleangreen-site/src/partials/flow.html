@@ -1,0 +1,65 @@
+<figure class="flow" aria-labelledby="flow-caption">
+  <div class="flow__ends">
+    <div class="flow__tile flow__tile--in">
+      <h2 class="flow__tile-title">Influent</h2>
+      <dl class="flow__dl">
+        <div><dt>BOD</dt><dd>190 <span>mg/L</span></dd></div>
+        <div><dt>TSS</dt><dd>305 <span>mg/L</span></dd></div>
+        <div><dt>TN</dt><dd>40 <span>mg/L</span></dd></div>
+      </dl>
+    </div>
+    <div class="flow__tile flow__tile--out">
+      <h2 class="flow__tile-title">Treated effluent</h2>
+      <dl class="flow__dl">
+        <div><dt>BOD</dt><dd>5 <span>mg/L</span></dd></div>
+        <div><dt>TSS</dt><dd>6 <span>mg/L</span></dd></div>
+        <div><dt>TN</dt><dd>10 <span>mg/L</span></dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <svg class="flow__tank" viewBox="0 0 560 160" role="img" aria-label="Cross-section of a FujiClean tank with five chambers. Wastewater enters on the left and the water gets clearer in each chamber until it leaves on the right.">
+    <defs>
+      <clipPath id="flow-clip"><rect x="72" y="26" width="416" height="108" rx="24"/></clipPath>
+      <marker id="flow-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="flow__arrowhead"/></marker>
+    </defs>
+    <g clip-path="url(#flow-clip)">
+      <rect class="flow__water w1" x="70" y="58" width="84" height="80"/>
+      <rect class="flow__water w2" x="154" y="58" width="96" height="80"/>
+      <rect class="flow__water w3" x="250" y="58" width="96" height="80"/>
+      <rect class="flow__water w4" x="346" y="58" width="78" height="80"/>
+      <rect class="flow__water w5" x="424" y="58" width="66" height="80"/>
+    </g>
+    <g class="flow__walls">
+      <line x1="154" y1="26" x2="154" y2="104"/>
+      <line x1="250" y1="26" x2="250" y2="104"/>
+      <line x1="346" y1="26" x2="346" y2="104"/>
+      <line x1="424" y1="26" x2="424" y2="104"/>
+    </g>
+    <rect class="flow__shell" x="70" y="24" width="420" height="112" rx="26"/>
+    <path class="flow__pipe flow__pipe--in" d="M18 98H66" marker-end="url(#flow-arrow)"/>
+    <path class="flow__pipe flow__pipe--out" d="M494 98H542" marker-end="url(#flow-arrow)"/>
+    <path class="flow__loop" d="M385 22V8H112V20" marker-end="url(#flow-arrow)"/>
+    <g class="flow__nums" aria-hidden="true">
+      <circle cx="112" cy="42" r="10"/><text x="112" y="46.5">1</text>
+      <circle cx="202" cy="42" r="10"/><text x="202" y="46.5">2</text>
+      <circle cx="298" cy="42" r="10"/><text x="298" y="46.5">3</text>
+      <circle cx="385" cy="42" r="10"/><text x="385" y="46.5">4</text>
+      <circle cx="457" cy="42" r="10"/><text x="457" y="46.5">5</text>
+    </g>
+  </svg>
+
+  <ol class="flow__steps">
+    <li>Sedimentation chamber</li>
+    <li>Anaerobic chamber</li>
+    <li>Aerobic contact filtration chamber</li>
+    <li>Clarification chamber</li>
+    <li>Disinfection chamber</li>
+  </ol>
+
+  <figcaption class="flow__caption" id="flow-caption">
+    Test averages for the FujiClean CEN5 under NSF/ANSI 40/245. The loop above the tank is the recirculation air-lift transfer between the clarification and sedimentation chambers.
+    BOD is biochemical oxygen demand, TSS is total suspended solids and TN is total nitrogen.
+    <a class="textlink" href="/specifications/#nsf-results">See all test results</a>
+  </figcaption>
+</figure>

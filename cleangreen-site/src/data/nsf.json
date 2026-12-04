@@ -1,0 +1,66 @@
+{
+  "_source": "NSF/ANSI Testing Results PDF (one page).",
+  "tests": [
+    {
+      "id": "ce5",
+      "title": "FujiClean CE5",
+      "subtitle": "545-gallon tank. Power use 1.3 kWh per day.",
+      "standard": "ANSI/NSF 40",
+      "conditions": "450 gpd, straight septic, no septic tank",
+      "rows": [
+        [
+          "BOD / CBOD",
+          "152",
+          "11"
+        ],
+        [
+          "TSS",
+          "259",
+          "13"
+        ],
+        [
+          "Total nitrogen",
+          "24",
+          "10"
+        ],
+        [
+          "Total phosphorus",
+          "9",
+          "7"
+        ]
+      ],
+      "notes": [
+        "Total nitrogen removal: 62%.",
+        "Total phosphorus removal: 22%.",
+        "Total nitrogen and phosphorus were sampled once per week."
+      ]
+    },
+    {
+      "id": "cen5",
+      "title": "FujiClean CEN5",
+      "subtitle": "749-gallon tank. Power use 1.3 kWh per day.",
+      "standard": "ANSI/NSF 40/245",
+      "conditions": "450 gpd, straight septic, no septic tank",
+      "rows": [
+        [
+          "BOD / CBOD",
+          "190",
+          "5"
+        ],
+        [
+          "TSS",
+          "305",
+          "6"
+        ],
+        [
+          "Total nitrogen",
+          "40",
+          "10"
+        ]
+      ],
+      "notes": [
+        "Fecal coliform with UV: 70 total colonies per 100 mL in the effluent (geometric mean)."
+      ]
+    }
+  ]
+}

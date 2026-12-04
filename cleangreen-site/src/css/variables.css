@@ -1,0 +1,53 @@
+/* Design tokens. Brand blue and green are sampled from the CGSS logo and the FujiClean spec sheets. */
+@font-face {
+  font-family: "Bricolage Grotesque Variable";
+  src: url("/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3 Variable";
+  src: url("/assets/fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Color */
+  --aquifer: #0a3552;      /* deep navy: footer, dark bands, headings */
+  --blue: #015e94;         /* brand blue: links, CEN series */
+  --blue-700: #014b77;
+  --water: #e8f3f8;        /* clear-water tint: hero and soft bands */
+  --water-200: #d2e7f1;
+  --leaf: #87b43f;         /* brand green: primary buttons, CE series */
+  --leaf-600: #709c2c;
+  --leaf-800: #43700f;     /* green safe for text on white */
+  --leaf-100: #edf4df;
+  --ink: #12222e;
+  --muted: #42586a;
+  --line: #d3e0e8;
+  --paper: #ffffff;
+  --paper-2: #f5f9fb;
+  --murk: #8e8460;         /* untreated water in the hero schematic */
+
+  /* Type */
+  --font-head: "Bricolage Grotesque Variable", "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Source Sans 3 Variable", "Source Sans 3", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-body: clamp(1.0625rem, 1.03rem + 0.15vw, 1.1875rem);
+  --fs-lead: clamp(1.1875rem, 1.1rem + 0.45vw, 1.4375rem);
+  --fs-small: 0.9375rem;
+  --fs-h1: clamp(2.5rem, 1.55rem + 4vw, 4.5rem);
+  --fs-h2: clamp(1.8rem, 1.35rem + 1.9vw, 2.875rem);
+  --fs-h3: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+
+  /* Space and shape */
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --measure: 66ch;
+  --wrap: 74rem;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 18px;
+  --header-h: 4.25rem;
+}

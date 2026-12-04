@@ -1,0 +1,126 @@
+/* ---------- Home hero: the water gets clearer as the page goes on ---------- */
+.hero { position: relative; overflow: hidden; padding-block: clamp(3rem, 7vw, 6rem) clamp(3.5rem, 8vw, 7rem); background: linear-gradient(105deg, #e9e3cf 0%, #d9ead9 38%, var(--water) 72%, #f4fafd 100%); }
+.hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 5px; background: linear-gradient(90deg, var(--murk), var(--leaf) 45%, var(--blue)); opacity: 0.9; }
+.hero__grid { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 62rem) { .hero__grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5.5fr); gap: 4rem; } }
+.hero__copy > * + * { margin-top: 1.5rem; }
+.hero__copy .lead { max-width: 40ch; color: #2d4659; }
+.hero__proof { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 2rem !important; padding-top: 1.25rem; border-top: 1px solid rgba(10, 53, 82, 0.2); font-weight: 600; color: var(--aquifer); font-size: 1rem; list-style: none; }
+
+/* Hero schematic: flow figure */
+.flow { margin: 0; background: rgba(255, 255, 255, 0.78); border: 1px solid rgba(10, 53, 82, 0.14); border-radius: var(--r-lg); padding: clamp(1rem, 2.5vw, 1.75rem); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.8) inset; }
+.flow__ends { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.5rem; }
+.flow__tile { border-radius: var(--r-md); padding: 0.85rem 1rem; }
+.flow__tile--in { background: #ece4c8; }
+.flow__tile--out { background: #d6edf7; text-align: right; }
+.flow__tile-title { font-size: 1rem; font-weight: 650; letter-spacing: 0; }
+.flow__dl { display: flex; gap: 1rem; margin-top: 0.4rem; }
+.flow__tile--out .flow__dl { justify-content: flex-end; }
+.flow__dl dt { font-size: 0.8125rem; font-weight: 650; color: var(--muted); }
+.flow__dl dd { font-family: var(--font-head); font-weight: 700; font-size: 1.5rem; line-height: 1.1; color: var(--aquifer); font-variant-numeric: tabular-nums; }
+.flow__dl dd span { font-family: var(--font-body); font-weight: 500; font-size: 0.75rem; color: var(--muted); }
+.flow__tank { display: block; width: 100%; height: auto; overflow: visible; }
+.flow__shell { fill: none; stroke: var(--aquifer); stroke-width: 3; }
+.flow__walls line { stroke: var(--aquifer); stroke-width: 2; }
+.flow__water.w1 { fill: #b9ab78; }
+.flow__water.w2 { fill: #aab98c; }
+.flow__water.w3 { fill: #8fc3b0; }
+.flow__water.w4 { fill: #a8d4e6; }
+.flow__water.w5 { fill: #cdeaf6; }
+.flow__pipe, .flow__loop { fill: none; stroke: var(--aquifer); stroke-width: 3; stroke-linecap: round; }
+.flow__loop { stroke-width: 2; stroke-dasharray: 5 5; }
+.flow__arrowhead { fill: var(--aquifer); }
+.flow__nums circle { fill: var(--aquifer); }
+.flow__nums text { fill: #fff; font: 700 12px var(--font-body); text-anchor: middle; }
+.flow__steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 0.4rem 1rem; margin-top: 0.75rem; font-size: 0.875rem; font-weight: 600; color: var(--aquifer); }
+.flow__steps li { counter-increment: s; display: flex; gap: 0.5rem; align-items: baseline; line-height: 1.25; }
+.flow__steps li::before { content: counter(s); flex: none; width: 1.25rem; height: 1.25rem; border-radius: 50%; background: var(--aquifer); color: #fff; font-size: 0.75rem; font-weight: 700; display: inline-grid; place-items: center; }
+.flow__caption { margin-top: 1rem; font-size: 0.875rem; color: var(--muted); }
+
+/* Water clears once on load; a single orchestrated moment */
+@media (prefers-reduced-motion: no-preference) {
+  .flow__water { animation: clear 1.6s cubic-bezier(.2, .7, .2, 1) both; }
+  .flow__water.w2 { animation-delay: 0.15s; }
+  .flow__water.w3 { animation-delay: 0.3s; }
+  .flow__water.w4 { animation-delay: 0.45s; }
+  .flow__water.w5 { animation-delay: 0.6s; }
+  @keyframes clear { from { fill: #b9ab78; } }
+}
+
+/* ---------- Interior hero ---------- */
+.page-hero { background: var(--aquifer); color: #fff; padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(2.5rem, 6vw, 4.5rem); position: relative; overflow: hidden; }
+.page-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: linear-gradient(90deg, var(--leaf), var(--blue)); }
+.page-hero h1 { color: #fff; font-size: clamp(2.25rem, 1.5rem + 3.2vw, 3.75rem); max-width: 18ch; }
+.page-hero .lead { margin-top: 1.25rem; color: #cfe3ee; max-width: 52ch; }
+.page-hero .actions { margin-top: 1.75rem; }
+.page-hero .crumbs, .page-hero .crumbs li + li::before { color: #b9cfdc; }
+.page-hero .crumbs a { color: #cfe6f3; }
+.page-hero--light { background: var(--water); color: var(--ink); }
+.page-hero--light h1 { color: var(--aquifer); }
+.page-hero--light .lead { color: #2d4659; }
+.page-hero--light .crumbs, .page-hero--light .crumbs li + li::before { color: var(--muted); }
+.page-hero--light .crumbs a { color: var(--blue); }
+
+/* ---------- Home: audience routes ---------- */
+.routes { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.route { display: grid; gap: 0.5rem 2rem; padding: 1.6rem 0; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; }
+@media (min-width: 48rem) { .route { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr) auto; align-items: center; } }
+.route__title { font-family: var(--font-head); font-size: 1.5rem; font-weight: 650; color: var(--aquifer); }
+.route__text { color: var(--muted); }
+.route__go { font-weight: 650; color: var(--blue); white-space: nowrap; }
+.route:hover .route__title { color: var(--blue); }
+.route:hover .route__go { text-decoration: underline; }
+
+/* ---------- Two-series cards on the systems page ---------- */
+.series { display: grid; gap: 1.5rem; }
+@media (min-width: 52rem) { .series { grid-template-columns: 1fr 1fr; gap: 2rem; } }
+.series__card { border: 1px solid var(--line); border-top: 6px solid var(--leaf); border-radius: var(--r-md); padding: 1.75rem; background: #fff; }
+.series__card--cen { border-top-color: var(--blue); }
+.series__card > * + * { margin-top: 0.9rem; }
+
+/* ---------- Installation figure ---------- */
+.install { margin: 0; }
+.install__svg { width: 100%; height: auto; display: block; border-radius: var(--r-md); background: #eef6fa; }
+.install__soil { fill: #e3d8c1; }
+.install__grass { fill: var(--leaf); }
+.install__roof { fill: #8da2b1; }
+.install__house { fill: #c4d0d9; }
+.install__door { fill: #7a8f9e; }
+.install__window { fill: #eef6fa; stroke: #7a8f9e; stroke-width: 2; }
+.install__blower { fill: var(--paper); stroke: var(--aquifer); stroke-width: 2.5; }
+.install__air { fill: none; stroke: var(--blue); stroke-width: 2.5; stroke-dasharray: 6 4; }
+.install__pipe { fill: none; stroke: var(--aquifer); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.install__pipe--out { stroke-width: 5; }
+.install__arrowhead { fill: var(--aquifer); }
+.install__tank { fill: #fff; stroke: var(--aquifer); stroke-width: 3; }
+.install__riser { fill: var(--leaf); stroke: var(--aquifer); stroke-width: 2; }
+.install__marks circle { fill: var(--aquifer); }
+.install__marks text { fill: #fff; font: 700 15px var(--font-body); text-anchor: middle; }
+.install__legend { list-style: none; counter-reset: l; display: grid; gap: 0.4rem 1.5rem; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); margin-top: 1rem; font-size: 0.9375rem; font-weight: 600; color: var(--aquifer); }
+.install__legend li { counter-increment: l; display: flex; gap: 0.6rem; align-items: baseline; }
+.install__legend li::before { content: counter(l); flex: none; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--aquifer); color: #fff; font-size: 0.8125rem; font-weight: 700; display: inline-grid; place-items: center; }
+
+/* ---------- Sample drawing ---------- */
+.drawing { margin: 0; }
+.drawing img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--r-md); background: #fff; }
+.drawing figcaption { margin-top: 0.75rem; font-size: var(--fs-small); color: var(--muted); max-width: 70ch; }
+
+/* ---------- Contact ---------- */
+.contact-grid { display: grid; gap: 3rem; }
+@media (min-width: 62rem) { .contact-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 4.5fr); gap: 5rem; align-items: start; } }
+.contact-card { background: var(--water); border-radius: var(--r-lg); padding: 1.75rem; }
+.contact-card > * + * { margin-top: 1.1rem; }
+.contact-card h2 { font-size: 1.5rem; }
+.contact-card dt { font-weight: 650; color: var(--aquifer); font-size: 0.9375rem; }
+.contact-card dd { margin-top: 0.15rem; }
+.contact-card dd + dt { margin-top: 0.9rem; }
+
+/* ---------- Events ---------- */
+.event { border: 1px solid var(--line); border-radius: var(--r-lg); padding: clamp(1.5rem, 4vw, 2.5rem); background: #fff; display: grid; gap: 1.25rem; }
+.event__when { font-family: var(--font-head); font-size: 1.75rem; font-weight: 650; color: var(--aquifer); }
+
+/* ---------- Tips ---------- */
+.tips { list-style: none; counter-reset: t; display: grid; gap: 0; border-top: 1px solid var(--line); }
+.tips li { counter-increment: t; display: grid; grid-template-columns: 2.5rem 1fr; gap: 0.5rem 1.25rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+.tips li::before { content: counter(t); font-family: var(--font-head); font-weight: 700; font-size: 1.5rem; color: var(--leaf-800); line-height: 1.2; }
+.tips h3 { margin-bottom: 0.4rem; }

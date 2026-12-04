@@ -1,0 +1,34 @@
+[
+  {
+    "id": "design-spec",
+    "title": "Design Specification Table",
+    "file": "fujiclean-design-specification-table.pdf",
+    "pages": "1 page",
+    "description": "Hydraulic load, blower and tank details for every CE and CEN model, with NSF test effluent.",
+    "readPath": "/specifications/#design-specification"
+  },
+  {
+    "id": "tech-spec",
+    "title": "Technical Specification Sheet and Installation Overview",
+    "file": "cgss-fujiclean-technical-specification-sheet-installation.pdf",
+    "pages": "2 pages",
+    "description": "FujiClean advantages, the treatment process, construction notes and the technical materials available to installers.",
+    "readPath": "/fujiclean-systems/"
+  },
+  {
+    "id": "nsf",
+    "title": "NSF/ANSI Testing Results",
+    "file": "fujiclean-nsf-test-results-summary.pdf",
+    "pages": "1 page",
+    "description": "Average influent and effluent results for the CE5 (NSF/ANSI 40) and the CEN5 (NSF/ANSI 40/245).",
+    "readPath": "/specifications/#nsf-results"
+  },
+  {
+    "id": "fc1",
+    "title": "FC-1 Onsite Wastewater Treatment Drawing",
+    "file": "fc-1-onsite-wastewater-treatment-drawing.pdf",
+    "pages": "1 sheet",
+    "description": "Sheet C-2: a CEN5 treatment detail, leaching field section and typical residential installation for a proposed 3-bedroom residence.",
+    "readPath": "/specifications/#drawing"
+  }
+]

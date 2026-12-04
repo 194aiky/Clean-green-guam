@@ -1,0 +1,67 @@
+<section class="page-hero page-hero--light" aria-labelledby="pg-title">
+  <div class="wrap">
+    {{block:breadcrumb}}
+    <h1 id="pg-title">Request a quote</h1>
+    <p class="lead">Tell us about your property and we will reply with the right system and next steps.</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="form-title">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 id="form-title">Project details</h2>
+      <form id="lead-form" class="form flow-y" novalidate>
+        <div class="form__row">
+          <div class="field"><label class="field__label" for="name">Full name</label>
+            <input class="field__input" id="name" name="name" type="text" autocomplete="name" required aria-describedby="err-name">
+            <p class="field__error" id="err-name"></p></div>
+          <div class="field"><label class="field__label" for="email">Email</label>
+            <input class="field__input" id="email" name="email" type="email" autocomplete="email" required aria-describedby="err-email">
+            <p class="field__error" id="err-email"></p></div>
+        </div>
+        <div class="form__row">
+          <div class="field"><label class="field__label" for="phone">Phone</label>
+            <input class="field__input" id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="err-phone">
+            <p class="field__error" id="err-phone"></p></div>
+          <div class="field"><label class="field__label" for="propertyLocation">Property location</label>
+            <input class="field__input" id="propertyLocation" name="propertyLocation" type="text" required aria-describedby="hint-loc err-propertyLocation">
+            <p class="field__hint" id="hint-loc">Village or street address</p>
+            <p class="field__error" id="err-propertyLocation"></p></div>
+        </div>
+        <div class="field"><label class="field__label" for="projectType">Project type</label>
+          <select class="field__select" id="projectType" name="projectType" required aria-describedby="err-projectType">
+            <option value="">Choose one</option>
+            <option value="new-build">New build</option>
+            <option value="septic-replacement">Septic replacement</option>
+            <option value="adu">Accessory dwelling unit (ADU)</option>
+            <option value="commercial">Commercial property</option>
+            <option value="maintenance">Maintenance of an existing system</option>
+            <option value="other">Something else</option>
+          </select>
+          <p class="field__error" id="err-projectType"></p></div>
+        <div class="field"><label class="field__label" for="message">Message <span class="field__opt">(optional)</span></label>
+          <textarea class="field__textarea" id="message" name="message" aria-describedby="err-message"></textarea>
+          <p class="field__error" id="err-message"></p></div>
+        <div class="field"><div class="consent">
+          <input id="consent" name="consent" type="checkbox" required aria-describedby="err-consent">
+          <label for="consent">I agree that CGSS may contact me about this request.</label></div>
+          <p class="field__error" id="err-consent"></p></div>
+        <div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn--primary" type="submit"><span class="spinner" aria-hidden="true"></span><span class="btn__label">Send request</span></button>
+        <div class="form__status" id="form-status" role="status" tabindex="-1" hidden></div>
+      </form>
+      <!-- CONFIRM: Privacy wording. Do you have a privacy policy to link beside the consent box? -->
+    </div>
+    <aside class="contact-card" aria-labelledby="cc-title">
+      <h2 id="cc-title">Prefer to talk?</h2>
+      <dl>
+        <dt>Office</dt><dd><a href="tel:{{site.officeTel}}">{{site.officePhone}}</a></dd>
+        <dt>Mobile</dt><dd><a href="tel:{{site.phoneTel}}">{{site.phone}}</a></dd>
+        <dt>Email</dt><dd><a href="mailto:{{site.email}}">{{site.email}}</a></dd>
+        <dt>Visit</dt><dd>{{site.street}}<br>{{site.unit}}<br>{{site.city}}, {{site.region}} {{site.postal}}</dd>
+      </dl>
+      <!-- CONFIRM: Opening hours, and that the mobile number is for public use. -->
+    </aside>
+  </div>
+  <script type="application/json" id="form-config">{"endpoint":"{{site.formEndpoint}}","timeoutMs":{{site.formTimeoutMs}},"officeTel":"{{site.officeTel}}","officePhone":"{{site.officePhone}}","email":"{{site.email}}"}</script>
+</section>

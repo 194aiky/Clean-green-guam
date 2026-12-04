@@ -1,0 +1,53 @@
+<section class="page-hero" aria-labelledby="pg-title">
+  <div class="wrap">
+    {{block:breadcrumb}}
+    <h1 id="pg-title">FujiClean specifications</h1>
+    <p class="lead">Design tables for every CE and CEN model, NSF/ANSI test results and a sample drawing.</p>
+  </div>
+</section>
+
+<section class="band band--tight" aria-labelledby="jump-title">
+  <div class="wrap">
+    <h2 id="jump-title" class="visually-hidden">On this page</h2>
+    <ul class="jump">
+      <li><a href="#design-specification">Design specification</a></li>
+      <li><a href="#nsf-results">NSF test results</a></li>
+      <li><a href="#drawing">Sample drawing</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band band--tight" id="design-specification" aria-labelledby="ds-title">
+  <div class="wrap">
+    <h2 id="ds-title">Design specification table</h2>
+    <p class="note">Values are as printed in the FujiClean Design Specification Table. <a class="textlink" href="/assets/pdf/fujiclean-design-specification-table.pdf" download>Download the PDF</a>.</p>
+    <h3 id="ce-spec-title" class="flow-y">{{block:spec-title ce}}</h3>
+    {{block:spec-table ce}}
+    <h3 id="cen-spec-title" class="flow-y">{{block:spec-title cen}}</h3>
+    {{block:spec-table cen}}
+    <!-- CONFIRM: Power use is 1.2 kWh/day for CE5 and CEN5 in the spec table but 1.3 kWh/day in the NSF summary. We show each as printed. Which should be published? -->
+    <!-- CONFIRM: The tech sheet lists design effluent limits with a symbol that prints as "!". Left out until confirmed. -->
+  </div>
+</section>
+
+<section class="band band--water" id="nsf-results" aria-labelledby="nsf-title">
+  <div class="wrap">
+    <h2 id="nsf-title">NSF/ANSI test results</h2>
+    <p class="note">Concentrations in mg/L unless noted. <a class="textlink" href="/assets/pdf/fujiclean-nsf-test-results-summary.pdf" download>Download the PDF</a>.</p>
+    <div class="flow-y">{{block:nsf-tables}}</div>
+  </div>
+</section>
+
+<section class="band" id="drawing" aria-labelledby="dr-title">
+  <div class="wrap">
+    <h2 id="dr-title">Sample drawing: FC-1</h2>
+    <figure class="drawing flow-y">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/photos/fc1-drawing-900.avif 900w, /assets/img/photos/fc1-drawing-1400.avif 1400w" sizes="(min-width: 75rem) 1100px, 100vw">
+        <source type="image/webp" srcset="/assets/img/photos/fc1-drawing-900.webp 900w, /assets/img/photos/fc1-drawing-1400.webp 1400w" sizes="(min-width: 75rem) 1100px, 100vw">
+        <img src="/assets/img/photos/fc1-drawing-1400.jpg" width="1400" height="1048" alt="FC-1 onsite wastewater treatment drawing showing the tank, risers, blower and piping in plan and section." loading="lazy" decoding="async">
+      </picture>
+      <figcaption>FC-1 onsite wastewater treatment drawing. <a class="textlink" href="/assets/pdf/fc-1-onsite-wastewater-treatment-drawing.pdf" download>Download the full PDF</a>.</figcaption>
+    </figure>
+  </div>
+</section>

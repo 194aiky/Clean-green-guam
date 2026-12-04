@@ -1,0 +1,34 @@
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <img class="footer__logo" src="/assets/img/logo-white.png" width="259" height="78" alt="Clean Green Sustainable Solutions" loading="lazy" decoding="async">
+      <p class="footer__tagline">{{site.tagline}}.</p>
+    </div>
+
+    <address class="footer__contact">
+      <h2 class="footer__heading">Visit or call</h2>
+      <p>{{site.street}}<br>{{site.unit}}<br>{{site.city}}, {{site.region}} {{site.postal}}</p>
+      <p>
+        Office <a href="tel:{{site.officeTel}}">{{site.officePhone}}</a><br>
+        Phone <a href="tel:{{site.phoneTel}}">{{site.phone}}</a><br>
+        <a href="mailto:{{site.email}}">{{site.email}}</a>
+      </p>
+      <p><a href="{{site.mapsUrl}}" rel="noopener" target="_blank">Open in Google Maps</a></p>
+    </address>
+
+    <nav class="footer__nav" aria-label="Explore">
+      <h2 class="footer__heading">Explore</h2>
+      {{block:nav-footer-explore}}
+    </nav>
+
+    <nav class="footer__nav" aria-label="Company">
+      <h2 class="footer__heading">Company</h2>
+      {{block:nav-footer-company}}
+    </nav>
+  </div>
+
+  <div class="wrap footer__legal">
+    <p>&copy; {{site.year}} {{site.name}}. FujiClean is a trademark of its owner.</p>
+    <p>Website by <a href="{{site.credit.url}}" rel="noopener">{{site.credit.name}}</a></p>
+  </div>
+</footer>

@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "home",
+    "file": "index.html",
+    "path": "/",
+    "title": "Onsite Wastewater Treatment in Guam | Clean Green Guam",
+    "description": "CGSS supplies NSF/ANSI-certified FujiClean Johkasou onsite wastewater systems for Guam and Micronesia, tested with WERI on Guam since 2010.",
+    "crumb": "Home",
+    "jsonld": [
+      "business",
+      "website"
+    ],
+    "scripts": []
+  },
+  {
+    "slug": "systems",
+    "file": "fujiclean-systems.html",
+    "path": "/fujiclean-systems/",
+    "title": "FujiClean CE and CEN Johkasou Systems | Clean Green Guam",
+    "description": "How FujiClean CE and CEN onsite wastewater treatment systems work: one tank, five chambers, NSF/ANSI 40 and 40/245 certified, with rules for responsible use.",
+    "crumb": "FujiClean systems",
+    "jsonld": [
+      "breadcrumb"
+    ],
+    "scripts": []
+  },
+  {
+    "slug": "specifications",
+    "file": "specifications.html",
+    "path": "/specifications/",
+    "title": "FujiClean Specifications, NSF Results and Install Notes | Guam",
+    "description": "Design specification tables for every FujiClean CE and CEN model, NSF/ANSI test results, installation notes and a sample drawing from Clean Green Guam.",
+    "crumb": "Specifications",
+    "jsonld": [
+      "breadcrumb"
+    ],
+    "scripts": []
+  },
+  {
+    "slug": "services",
+    "file": "services.html",
+    "path": "/services/",
+    "title": "Wastewater System Supply, Installation and Maintenance | Guam",
+    "description": "Clean Green Guam supplies FujiClean systems, supports project design, and works with its Green Tech affiliate on installation and maintenance across Guam and Micronesia.",
+    "crumb": "Services",
+    "jsonld": [
+      "breadcrumb"
+    ],
+    "scripts": []
+  },
+  {
+    "slug": "law",
+    "file": "guam-pl-37-105.html",
+    "path": "/guam-pl-37-105/",
+    "title": "Guam Public Law 37-105 and Onsite Wastewater Systems | CGSS",
+    "description": "What Guam Public Law 37-105 and Public Law 38-7 mean for onsite wastewater treatment systems and accessory dwelling units, and how Clean Green Guam can help.",
+    "crumb": "Guam Public Law 37-105",
+    "jsonld": [
+      "breadcrumb"
+    ],
+    "scripts": []
+  },
+  {
+    "slug": "resources",
+    "file": "resources.html",
+    "path": "/resources/",
+    "title": "Wastewater System Resources and Downloads | Clean Green Guam",
+    "description": "Download FujiClean specification tables, NSF/ANSI test results, the technical specification sheet and a sample onsite wastewater treatment drawing.",
+    "crumb": "Resources",
+    "jsonld": [
+      "breadcrumb"
+    ],
+    "scripts": []
+  },
+  {
+    "slug": "about",
+    "file": "about.html",
+    "path": "/about/",
+    "title": "About Clean Green Sustainable Solutions | Tamuning, Guam",
+    "description": "CGSS has brought FujiClean Johkasou systems to Guam since 2010 and tested them with the Water and Environmental Research Institute. Meet the team behind Clean Green Guam.",
+    "crumb": "About",
+    "jsonld": [
+      "breadcrumb"
+    ],
+    "scripts": []
+  },
+  {
+    "slug": "events",
+    "file": "events.html",
+    "path": "/events/",
+    "title": "Events and Workshops | Clean Green Guam",
+    "description": "Learn about FujiClean Johkasou systems at Clean Green Guam's upcoming event for architects, engineers, contractors, plumbers and homeowners. Date to be announced.",
+    "crumb": "Events",
+    "jsonld": [
+      "breadcrumb"
+    ],
+    "scripts": []
+  },
+  {
+    "slug": "tips",
+    "file": "water-saving-tips.html",
+    "path": "/water-saving-tips/",
+    "title": "Water-Saving Tips for Guam Homes | Clean Green Guam",
+    "description": "Seven practical ways to use less water at home, from fixing leaks to landscaping with native plants, from Clean Green Guam.",
+    "crumb": "Water-saving tips",
+    "jsonld": [
+      "breadcrumb"
+    ],
+    "scripts": []
+  },
+  {
+    "slug": "contact",
+    "file": "contact.html",
+    "path": "/contact/",
+    "title": "Request a Quote | Clean Green Guam, Tamuning",
+    "description": "Request a quote for a FujiClean onsite wastewater treatment system. Call Clean Green Guam in Tamuning at (671) 649-3463 or send your project details online.",
+    "crumb": "Contact",
+    "jsonld": [
+      "business",
+      "breadcrumb"
+    ],
+    "scripts": [
+      "form"
+    ]
+  }
+]

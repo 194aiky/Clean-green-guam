@@ -1,0 +1,41 @@
+<section class="page-hero" aria-labelledby="pg-title">
+  <div class="wrap">
+    {{block:breadcrumb}}
+    <h1 id="pg-title">About Clean Green Sustainable Solutions</h1>
+    <p class="lead">Our mission is healthier communities and sustainable island living on Guam and across Micronesia.</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="story-title">
+  <div class="wrap split">
+    <div class="split__head"><h2 id="story-title">Our story</h2></div>
+    <div class="split__body prose">
+      <p>CGSS brings FujiClean Johkasou onsite wastewater treatment systems to Guam and Micronesia. The company is led by David Damian.</p>
+      <p>In 2010 we studied the Japanese Johkasou system in the field. In December of that year the first system on Guam went in at Yigo. It was tested and monitored with the Water and Environmental Research Institute (WERI), led by Dr. Joseph Rouse.</p>
+      <p>The system kept running through island power outages, typhoons and earthquakes.</p>
+      <!-- CONFIRM: May we name Dr. Rouse and David Damian? Do you have a team portrait and bios? -->
+    </div>
+  </div>
+</section>
+
+<section class="band band--water" aria-labelledby="tl-title">
+  <div class="wrap split">
+    <div class="split__head"><h2 id="tl-title">Timeline</h2></div>
+    <div class="split__body">{{block:timeline}}</div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="field-title">
+  <div class="wrap">
+    <h2 id="field-title">In the field</h2>
+    <div class="flow-y">{{block:gallery about}}</div>
+  </div>
+</section>
+
+<section class="band band--aquifer" aria-labelledby="cta-title">
+  <div class="wrap">
+    <h2 id="cta-title">Visit our Tamuning office</h2>
+    <address class="flow-y">{{site.street}}, {{site.unit}}, {{site.city}}, {{site.region}} {{site.postal}}<br><a href="tel:{{site.officeTel}}">{{site.officePhone}}</a></address>
+    <p class="actions flow-y"><a class="btn btn--primary" href="/contact/">Request a quote</a></p>
+  </div>
+</section>

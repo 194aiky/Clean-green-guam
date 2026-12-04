@@ -1,0 +1,441 @@
+{
+  "_source": "Design Specification Table PDF (CE5-CE6KG, CEN5-CEN50). BOD removal rows come from the Technical Specification Sheet PDF, which has no CEN50 value.",
+  "_confirm": [
+    "The Technical Specification Sheet lists design effluent limits (BOD, TSS, TN) with a symbol that prints as '!' in the PDF (probably a less-than-or-equal sign). Those rows are left out until the owner confirms the symbol.",
+    "CEN50 blower details and BOD removal are blank in the source PDFs. The tables show a dash.",
+    "Power use is 1.2 kWh/day for both CE5 and CEN5 in the specification table, but 1.3 kWh/day in the NSF test summary. The tables use 1.2 and the NSF section uses 1.3, each as printed in its source. Confirm which to publish.",
+    "CE5 effluent TSS is 12 mg/L in the specification table (series average) and 13 mg/L in the NSF test summary (CE5 only). Both are shown as printed.",
+    "The Technical Specification Sheet drawing labels a 12 inch maximum riser height, but its construction notes say 24 inches. The site uses the notes (24 inches). Confirm."
+  ],
+  "ce": {
+    "title": "CE Series",
+    "subtitle": "BOD, TSS, TN*",
+    "models": [
+      "CE5",
+      "CE7",
+      "CE10",
+      "CE14",
+      "CE21",
+      "CE30",
+      "CE6KG"
+    ],
+    "groups": [
+      {
+        "title": null,
+        "rows": [
+          [
+            "Hydraulic load (GPD)",
+            [
+              "500",
+              "700",
+              "1,000",
+              "1,350",
+              "1,900",
+              "2,700",
+              "6,000"
+            ]
+          ],
+          [
+            "BOD removal (lbs/day)",
+            [
+              "0.52",
+              "0.73",
+              "1.04",
+              "1.46",
+              "2.08",
+              "3.12",
+              "6.93"
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Blower",
+        "rows": [
+          [
+            "Blower model",
+            [
+              "80RII",
+              "80RII",
+              "100RII",
+              "150RII",
+              "200RII",
+              "150RII × 2",
+              "200RII × 4"
+            ]
+          ],
+          [
+            "Normal pressure (kPa)",
+            [
+              "15",
+              "15",
+              "18",
+              "20",
+              "20",
+              "20",
+              "20"
+            ]
+          ],
+          [
+            "Airflow (CFM / L/min)",
+            [
+              "2.8 / 80",
+              "2.8 / 80",
+              "3.5 / 100",
+              "5.3 / 150",
+              "7.0 / 200",
+              "10.6 / 300",
+              "28.0 / 800"
+            ]
+          ],
+          [
+            "Power use (kWh/day)",
+            [
+              "1.2",
+              "1.2",
+              "1.7",
+              "2.7",
+              "3.7",
+              "5.4",
+              "14.8"
+            ]
+          ],
+          [
+            "Blower weight (lbs)",
+            [
+              "11",
+              "11",
+              "11",
+              "20",
+              "20",
+              "20 × 2",
+              "20 × 4"
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Tank (fiber-reinforced plastic)",
+        "rows": [
+          [
+            "Height (in)",
+            [
+              "62",
+              "66",
+              "74",
+              "78",
+              "82",
+              "88",
+              "88"
+            ]
+          ],
+          [
+            "Length (in)",
+            [
+              "85",
+              "96",
+              "99",
+              "119",
+              "153",
+              "184",
+              "435"
+            ]
+          ],
+          [
+            "Width (in)",
+            [
+              "44",
+              "50",
+              "57",
+              "69",
+              "73",
+              "79",
+              "116"
+            ]
+          ],
+          [
+            "Weight (lbs)",
+            [
+              "397",
+              "463",
+              "705",
+              "926",
+              "1,168",
+              "1,543",
+              "2,900"
+            ]
+          ],
+          [
+            "Inlet invert (in)",
+            [
+              "49",
+              "53",
+              "61",
+              "62",
+              "65",
+              "71",
+              "67"
+            ]
+          ],
+          [
+            "Outlet invert (in)",
+            [
+              "47",
+              "51",
+              "59",
+              "59.5",
+              "63",
+              "69",
+              "64"
+            ]
+          ],
+          [
+            "Access ports",
+            [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "7"
+            ]
+          ],
+          [
+            "Access port diameter",
+            [
+              "3 @ 20\"",
+              "2 @ 20\", 1 @ 24\"",
+              "2 @ 20\", 1 @ 24\"",
+              "2 @ 20\", 1 @ 24\"",
+              "2 @ 20\", 1 @ 24\"",
+              "2 @ 20\", 1 @ 24\"",
+              "4 @ 24\" × 24\", 3 @ 24\" × 48\""
+            ]
+          ],
+          [
+            "Total volume (gal)",
+            [
+              "545",
+              "749",
+              "1,069",
+              "1,498",
+              "2,252",
+              "3,199",
+              "7,267"
+            ]
+          ]
+        ]
+      }
+    ],
+    "footnote": "* TN removal for CE systems is based on field testing. Contact FujiClean USA for details.",
+    "effluent": "NSF/ANSI 40 test effluent (average): CBOD 11 mg/L, TSS 12 mg/L."
+  },
+  "cen": {
+    "title": "CEN Series",
+    "subtitle": "BOD, TSS, enhanced TN",
+    "models": [
+      "CEN5",
+      "CEN7",
+      "CEN10",
+      "CEN14",
+      "CEN21",
+      "CEN50"
+    ],
+    "groups": [
+      {
+        "title": null,
+        "rows": [
+          [
+            "Hydraulic load (GPD)",
+            [
+              "500",
+              "700",
+              "1,000",
+              "1,350",
+              "1,900",
+              "4,500"
+            ]
+          ],
+          [
+            "BOD removal (lbs/day)",
+            [
+              "0.69",
+              "0.97",
+              "1.38",
+              "1.86",
+              "2.9",
+              "—"
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Blower",
+        "rows": [
+          [
+            "Blower model",
+            [
+              "80RII",
+              "100RII",
+              "150RII",
+              "200RII",
+              "150RII × 2",
+              "—"
+            ]
+          ],
+          [
+            "Normal pressure (kPa)",
+            [
+              "15",
+              "18",
+              "20",
+              "20",
+              "20",
+              "—"
+            ]
+          ],
+          [
+            "Airflow (CFM / L/min)",
+            [
+              "2.8 / 80",
+              "3.5 / 100",
+              "5.3 / 150",
+              "7.0 / 200",
+              "10.6 / 300",
+              "—"
+            ]
+          ],
+          [
+            "Power use (kWh/day)",
+            [
+              "1.2",
+              "1.7",
+              "2.7",
+              "3.7",
+              "5.4",
+              "—"
+            ]
+          ],
+          [
+            "Blower weight (lbs)",
+            [
+              "11",
+              "11",
+              "20",
+              "20",
+              "20 × 2",
+              "—"
+            ]
+          ]
+        ]
+      },
+      {
+        "title": "Tank (fiber-reinforced plastic)",
+        "rows": [
+          [
+            "Height (in)",
+            [
+              "66",
+              "74",
+              "78",
+              "82",
+              "88",
+              "110"
+            ]
+          ],
+          [
+            "Length (in)",
+            [
+              "96",
+              "99",
+              "119",
+              "153",
+              "184",
+              "304"
+            ]
+          ],
+          [
+            "Width (in)",
+            [
+              "49",
+              "57",
+              "69",
+              "73",
+              "79",
+              "99"
+            ]
+          ],
+          [
+            "Weight (lbs)",
+            [
+              "463",
+              "705",
+              "926",
+              "1,168",
+              "1,543",
+              "2,400"
+            ]
+          ],
+          [
+            "Inlet invert (in)",
+            [
+              "53",
+              "61",
+              "62",
+              "65",
+              "71",
+              "86"
+            ]
+          ],
+          [
+            "Outlet invert (in)",
+            [
+              "51",
+              "59",
+              "59.5",
+              "63",
+              "69",
+              "84"
+            ]
+          ],
+          [
+            "Access ports",
+            [
+              "3",
+              "3",
+              "3",
+              "3",
+              "3",
+              "5"
+            ]
+          ],
+          [
+            "Access port diameter",
+            [
+              "2 @ 20\", 1 @ 24\"",
+              "2 @ 20\", 1 @ 24\"",
+              "2 @ 20\", 1 @ 24\"",
+              "2 @ 20\", 1 @ 24\"",
+              "2 @ 20\", 1 @ 24\"",
+              "2 @ 24\", 3 @ 24\" × 48\""
+            ]
+          ],
+          [
+            "Total volume (gal)",
+            [
+              "749",
+              "1,069",
+              "1,498",
+              "2,252",
+              "3,199",
+              "7,020"
+            ]
+          ]
+        ]
+      }
+    ],
+    "footnote": "CEN50 blower details and BOD removal are not listed in the source tables. Contact CGSS for details.",
+    "effluent": "NSF/ANSI 40/245 test effluent (average): CBOD 5 mg/L, TSS 6 mg/L, TN 10 mg/L."
+  }
+}

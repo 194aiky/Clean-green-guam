@@ -1,0 +1,180 @@
+{
+  "_readme": "One entry per photo. Original files live in source-images/ (text-free versions go in source-images/cleaned/ under the same name). Run `npm run images` then `npm run build`. Groups: feature = hero-size picks, guam = Guam project gallery, world = projects outside Guam. Captions name a place only where the file name does; the owner should confirm locations and dates.",
+  "photos": [
+    {
+      "id": "guam-lids-house",
+      "group": "feature",
+      "sourceName": "imgi_76_WhatsAppImage2026-01-24at10.16.46PM1.jpg",
+      "alt": "Three grey access covers sit level with the sand backfill beside a white single-storey house in Guam, with a pickup truck and tropical trees behind.",
+      "caption": "Access covers at grade after installation, Guam"
+    },
+    {
+      "id": "guam-inspection",
+      "group": "feature",
+      "sourceName": "imgi_82_20260225_101402.jpg",
+      "alt": "Two people crouch beside an open FujiClean access port in a gravel yard, one holding a phone over the piping inside the tank.",
+      "caption": "Inspecting a system through an access port"
+    },
+    {
+      "id": "guam-site-visit",
+      "group": "feature",
+      "sourceName": "imgi_64_GuamProject2025.jpg",
+      "alt": "Two people review printed plans on a cleared, gravel-covered lot in Guam under a bright cloudy sky, with houses in the distance.",
+      "caption": "Site review on a Guam project, 2025"
+    },
+    {
+      "id": "guam-backfill-ce7",
+      "group": "guam",
+      "sourceName": "imgi_77_WhatsAppImage2026-01-24at10.16.46PM2.jpg",
+      "alt": "A worker guides a tank marked CE-7 into an excavation while a backhoe pours sand backfill beside it.",
+      "caption": "Sand backfill around a CE-7 tank"
+    },
+    {
+      "id": "guam-tank-in-trench",
+      "group": "guam",
+      "sourceName": "imgi_81_WhatsAppImage2026-01-24at10.16.47PM.jpg",
+      "alt": "A cream-coloured three-port tank sits in an open trench with a ladder against it and a backhoe working in the background.",
+      "caption": "Tank set in its excavation"
+    },
+    {
+      "id": "guam-tank-and-box",
+      "group": "guam",
+      "sourceName": "imgi_78_WhatsAppImage2026-01-24at10.16.46PM3.jpg",
+      "alt": "A FujiClean tank with black pipes sits in an excavation next to a white concrete box with its lid leaning beside it.",
+      "caption": "Tank and concrete box during installation"
+    },
+    {
+      "id": "guam-box-and-lids",
+      "group": "guam",
+      "sourceName": "imgi_79_WhatsAppImage2026-01-24at10.16.46PM.jpg",
+      "alt": "A white concrete box in the foreground, with three grey tank access covers visible in the sand behind it.",
+      "caption": "Finished access covers and concrete box"
+    },
+    {
+      "id": "guam-cen5-site",
+      "group": "guam",
+      "sourceName": "imgi_80_WhatsAppImage2026-01-24at10.16.47PM1.jpg",
+      "alt": "A man photographs a tank with three open access ports, partly hidden behind a white storage tote, beside a brown house.",
+      "caption": "Documenting a tank before backfill"
+    },
+    {
+      "id": "guam-lids-sand",
+      "group": "guam",
+      "sourceName": "imgi_73_20251001_090535.jpg",
+      "alt": "Close view of three grey access covers set in pale sand backfill.",
+      "caption": "Three access covers in the backfill, October 2025"
+    },
+    {
+      "id": "guam-house-excavation",
+      "group": "guam",
+      "sourceName": "imgi_72_20251001_090507.jpg",
+      "alt": "Three grey access covers on a mound of sand in front of a white house, with an open trench cut into the coral foreground.",
+      "caption": "Tank covers and leaching trench, October 2025"
+    },
+    {
+      "id": "guam-open-pit",
+      "group": "guam",
+      "sourceName": "imgi_75_20250911_102139.jpg",
+      "alt": "A deep excavation cut into coral limestone with a ladder in it, in front of a white house with a portable toilet beside it.",
+      "caption": "Excavation ready for a tank, September 2025"
+    },
+    {
+      "id": "vietnam-leveling",
+      "group": "world",
+      "sourceName": "imgi_71_Vietnam2.jpg",
+      "alt": "A worker in a yellow hard hat checks the level across the three access covers of a tank set in an excavation beside a brick building.",
+      "caption": "Levelling a tank, Vietnam"
+    },
+    {
+      "id": "vietnam-forklift",
+      "group": "world",
+      "sourceName": "imgi_70_Vietnam1.jpg",
+      "alt": "A forklift carries a large white CE-5 tank down a dirt lane past a row of unfinished brick buildings.",
+      "caption": "Delivering a CE-5 tank, Vietnam"
+    },
+    {
+      "id": "japan-site",
+      "group": "world",
+      "sourceName": "imgi_52_Japan201021.jpg",
+      "alt": "A footpath beside a narrow canal in a Japanese neighbourhood, with a white truck on the left and autumn trees along the path.",
+      "caption": "Japan, October 2010"
+    },
+    {
+      "id": "usa-tanks",
+      "group": "world",
+      "sourceName": "imgi_65_USA1.jpg",
+      "alt": "Rows of white FujiClean tanks with green lids stacked on pallets in a yard surrounded by trees.",
+      "caption": "Tanks ready for delivery, USA"
+    },
+    {
+      "id": "usa-residential",
+      "group": "world",
+      "sourceName": "imgi_66_P1010873.jpg",
+      "alt": "Three round green covers sit in a lawn behind a green house while two dogs play near a tree.",
+      "caption": "Residential installation, USA"
+    },
+    {
+      "id": "about-rouse",
+      "group": "about",
+      "sourceName": "hires_imgi_5_Dr.-Rouse.jpg",
+      "alt": "A man in a grey T-shirt looks down at two open access ports in the ground at a test site.",
+      "caption": "Dr. Joseph Rouse of WERI at a test site"
+    },
+    {
+      "id": "japan-crane",
+      "group": "world",
+      "sourceName": "hires_imgi_4_IMG_0748.jpg",
+      "alt": "A crane lifts a cream-coloured three-port tank from a truck beside a grey building while workers guide it.",
+      "caption": "Lifting a tank from a truck with a crane"
+    },
+    {
+      "id": "japan-site-visit",
+      "group": "world",
+      "sourceName": "hires_imgi_53_IMG_0814.jpg",
+      "alt": "Two men in jackets pose on a sandy building site while two workers in hard hats dig around grey access covers.",
+      "caption": "Site visit during an installation"
+    },
+    {
+      "id": "guam-excavator",
+      "group": "guam",
+      "sourceName": "hires_imgi_11_IMG_1101.jpg",
+      "alt": "An excavator digs a trench beside a white CE-series tank under a roofed carport, with palm trees behind.",
+      "caption": "Trenching beside a CE tank"
+    },
+    {
+      "id": "guam-backhoe-lift",
+      "group": "guam",
+      "sourceName": "hires_imgi_59_IMG_1146.jpg",
+      "alt": "Two workers steady a white three-port tank as a backhoe swings it along a quiet road lined with tropical trees.",
+      "caption": "Moving a tank into position with a backhoe"
+    },
+    {
+      "id": "tank-level",
+      "group": "about",
+      "sourceName": "hires_imgi_10_IMG_1153.jpg",
+      "alt": "A spirit level rests across an open access port, showing a grey pipe and a label inside the white tank.",
+      "caption": "Checking the tank is level"
+    },
+    {
+      "id": "guam-lids-coral",
+      "group": "guam",
+      "sourceName": "hires_imgi_71_IMG_1167.jpg",
+      "alt": "Three grey access risers stand in pale sand beside a coral limestone trench above a buried white tank.",
+      "caption": "Access risers set in sand backfill"
+    },
+    {
+      "id": "guam-sampling",
+      "group": "about",
+      "sourceName": "hires_imgi_19_IMG_1211.jpg",
+      "alt": "A technician in gloves fills a sample bottle at an open access port while a red scoop rests on the lid beside it.",
+      "caption": "Taking a water sample at an access port"
+    },
+    {
+      "id": "guam-coast",
+      "group": "feature",
+      "sourceName": "hires_guam-coast-20240618.jpg",
+      "alt": "Waves break against a rocky limestone coastline below a green headland under a partly cloudy sky.",
+      "caption": "Guam's coastline"
+    }
+  ]
+}
